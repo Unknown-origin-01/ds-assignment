@@ -1,0 +1,5 @@
+# Compiled executable
+matrix
+
+# Object files
+*.o
